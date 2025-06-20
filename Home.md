@@ -8,7 +8,7 @@ Ce sous-plugin d'Attestoodle permet de sauvegarder des formations  (au sens Atte
 
 ## Sauvegarde d'une formation
 
-Dans la page d'administration d'une formation (au sens Attestoodle du terme), tout en bas, à coté du rapport global de la formation, se trouve un bouton `Sauvegarder`. 
+Dans la page d'administration d'une formation (au sens Attestoodle du terme), tout en bas, à coté du `rapport global de la formation`, se trouve un bouton `Sauvegarder`. 
 
 ## Restauration d'une formation
 
