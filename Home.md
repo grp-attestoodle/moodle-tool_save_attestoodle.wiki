@@ -12,4 +12,4 @@ Dans la page d'administration d'une formation (au sens Attestoodle du terme), to
 
 ## Restauration d'une formation
 
-Dans votre page de profil utilisateur (vos préférences) doit se trouver un bloc `Attestoodle`. Dans ce dernier, il y a un lien pour lancer la restauration d'une formation.
+Dans votre page de profil utilisateur (`user/profile.php?id=`(votre id de profil), pas dans vos préférences) doit se trouver un bloc `Attestoodle`. Dans ce dernier, il y a un lien pour lancer la restauration d'une formation.
